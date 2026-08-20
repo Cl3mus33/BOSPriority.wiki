@@ -75,13 +75,10 @@ BOSPriority targets Skyrim Special Edition. If you need this for another version
 [GitHub issues](https://github.com/Cl3mus33/BOSPriority/issues) to see if it's already been
 requested before opening a new one.
 
-## What's the difference between BOSPriority and the BOS AIO Patcher xEdit script?
+## Does BOSPriority generate BOS entries from ESPs?
 
-They solve different problems. BOSPriority manages **existing** `_SWAP.ini` files and their
-conflicts. It does not generate new BOS entries from ESPs/plugins — that's what the separate
-`BOS AIO Patcher.pas` xEdit script is for. If you're looking to *create* BOS swap rules from
-plugin data rather than resolve conflicts between rules that already exist, that script is the
-tool you want instead.
+No — BOSPriority only manages **existing** `_SWAP.ini` files and resolves conflicts between them.
+It doesn't create new BOS swap rules from ESP/plugin data.
 
 ## Nexus shows "some files not scanned" / my antivirus flagged the .exe
 
